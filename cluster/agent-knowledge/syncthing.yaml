@@ -28,7 +28,7 @@ spec:
       containers:
         - name: syncthing
           # Digest-pinned to the arm64 image; the tag is mutable on Docker Hub.
-          image: syncthing/syncthing:1.29.7@sha256:ce219553fce405a08acc5b008d82a8e515b6aa7867cb322e243740ee94133b8a
+          image: syncthing/syncthing:2.1.7@sha256:70c9a54b387b5701ace23e714174ae5009eab20f12085c4bab45cbb795675735
           securityContext:
             allowPrivilegeEscalation: false
             readOnlyRootFilesystem: true

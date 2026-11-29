@@ -24,7 +24,7 @@ spec:
           type: RuntimeDefault
       initContainers:
         - name: seed-config
-          image: eceasy/cli-proxy-api:v8.0.50@sha256:21f823945675a80b219bddc632a3716079b5a6fcecf32c840cad29dba5754e84
+          image: eceasy/cli-proxy-api:v8.1.8@sha256:29717a242f16aa12256b36a2d7781349c9992009c
           command: ["/bin/sh", "-ec"]
           args:
             # Management UI owns the writable config after initial seeding.
@@ -42,7 +42,7 @@ spec:
               readOnly: true
       containers:
         - name: cliproxyapi
-          image: eceasy/cli-proxy-api:v8.0.50@sha256:21f823945675a80b219bddc632a3716079b5a6fcecf32c840cad29dba5754e84
+          image: eceasy/cli-proxy-api:v8.1.8@sha256:29717a242f16aa12256b36a2d7781349c9992009c
           command: ["/CLIProxyAPI/CLIProxyAPI"]
           args: ["-config", "/data/config.yaml"]
           securityContext:

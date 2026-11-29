@@ -4,6 +4,7 @@ providers:
     api: http://cliproxyapi.cliproxyapi.svc.cluster.local/v1
     key_env: OPENAI_API_KEY
     transport: chat_completions
+    session_affinity_header: X-Session-ID
     # Hermes does not infer reasoning support for this private service host.
     extra_body:
       reasoning:

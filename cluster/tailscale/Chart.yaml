@@ -3,10 +3,10 @@ name: tailscale
 description: A Helm chart for Kubernetes
 type: application
 version: 0.1.0
-appVersion: "1.16.0"
+appVersion: "1.104.7"
 
 dependencies:
   - name: tailscale-operator
-    version: 1.98.9
+    version: 1.104.7
     condition: tailscale-operator.enabled
     repository: https://pkgs.tailscale.com/helmcharts

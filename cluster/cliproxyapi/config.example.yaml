@@ -2,6 +2,9 @@ config-version: 8
 server:
   host: ""
   port: 8317
+  shutdown-timeout: 15
+  response-compression:
+    enabled: true
 management:
   allow-remote: true
   disable-auto-update-panel: true
@@ -15,7 +18,9 @@ oauth:
 routing:
   strategy: round-robin
   session-affinity: true
+  session-affinity-ttl: "1h"
   session-affinity-subagents: true
+  session-affinity-rebind-on: "any"
   force-model-prefix: false
   retry:
     request-retry: 1

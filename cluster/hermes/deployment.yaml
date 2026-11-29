@@ -23,7 +23,7 @@ spec:
       # is a general agent and must not be held hostage by the vault being
       # down - degraded beats absent.
       - name: wait-for-obsidian-mcp
-        image: busybox:1.36
+        image: busybox:1.37
         command:
         - sh
         - -c
@@ -56,7 +56,7 @@ spec:
           mountPath: /opt/hermes/ssh
       containers:
       - name: hermes
-        image: nousresearch/hermes-agent:v2026.9.14
+        image: nousresearch/hermes-agent:v0.23.5
         command: ["hermes", "gateway", "run"]
         env:
         - name: OPENAI_API_KEY
@@ -80,7 +80,7 @@ spec:
         - name: ssh-dir
           mountPath: /opt/hermes/ssh
       - name: dashboard
-        image: nousresearch/hermes-agent:v2026.9.14
+        image: nousresearch/hermes-agent:v0.23.5
         command: ["hermes", "dashboard"]
         env:
         - name: GATEWAY_HEALTH_URL

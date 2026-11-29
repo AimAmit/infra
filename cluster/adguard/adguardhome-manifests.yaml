@@ -5,7 +5,7 @@ metadata:
     app.kubernetes.io/instance: adguardhome
     app.kubernetes.io/managed-by: Helm
     app.kubernetes.io/name: adguardhome
-    app.kubernetes.io/version: v0.107.64
+    app.kubernetes.io/version: v1.0.0
     helm.sh/chart: adguardhome-0.1.12
   name: adguardhome
 spec:
@@ -48,7 +48,7 @@ metadata:
     app.kubernetes.io/instance: adguardhome
     app.kubernetes.io/managed-by: Helm
     app.kubernetes.io/name: adguardhome
-    app.kubernetes.io/version: v0.107.64
+    app.kubernetes.io/version: v1.0.0
     helm.sh/chart: adguardhome-0.1.12
   name: adguardhome-conf
   namespace: adguard
@@ -68,7 +68,7 @@ metadata:
     app.kubernetes.io/instance: adguardhome
     app.kubernetes.io/managed-by: Helm
     app.kubernetes.io/name: adguardhome
-    app.kubernetes.io/version: v0.107.64
+    app.kubernetes.io/version: v1.0.0
     helm.sh/chart: adguardhome-0.1.12
   name: adguardhome-work
   namespace: adguard
@@ -86,7 +86,7 @@ metadata:
     app.kubernetes.io/instance: adguardhome
     app.kubernetes.io/managed-by: Helm
     app.kubernetes.io/name: adguardhome
-    app.kubernetes.io/version: v0.107.64
+    app.kubernetes.io/version: v1.0.0
     helm.sh/chart: adguardhome-0.1.12
   name: adguardhome
 spec:
@@ -103,11 +103,11 @@ spec:
         app.kubernetes.io/instance: adguardhome
         app.kubernetes.io/managed-by: Helm
         app.kubernetes.io/name: adguardhome
-        app.kubernetes.io/version: v0.107.64
+        app.kubernetes.io/version: v1.0.0
         helm.sh/chart: adguardhome-0.1.12
     spec:
       containers:
-      - image: adguard/adguardhome:v0.107.64
+      - image: adguard/adguardhome:v1.0.0
         imagePullPolicy: IfNotPresent
         livenessProbe:
           failureThreshold: 3
@@ -175,7 +175,7 @@ metadata:
     app.kubernetes.io/instance: adguardhome
     app.kubernetes.io/managed-by: Helm
     app.kubernetes.io/name: adguardhome
-    app.kubernetes.io/version: v0.107.64
+    app.kubernetes.io/version: v1.0.0
     helm.sh/chart: adguardhome-0.1.12
   name: adguardhome
 spec:

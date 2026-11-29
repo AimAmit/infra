@@ -12,7 +12,7 @@ spec:
     # Helm chart from the prometheus-community repo
     - repoURL: https://prometheus-community.github.io/helm-charts
       chart: kube-prometheus-stack
-      targetRevision: 87.2.1 # Latest stable
+      targetRevision: 94.2.1 # Latest stable
       helm:
         valueFiles:
           - $values/cluster/prometheus-stack/values.yaml

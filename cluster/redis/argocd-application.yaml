@@ -11,7 +11,7 @@ spec:
   sources:
     - repoURL: registry-1.docker.io/bitnamicharts
       chart: redis
-      targetRevision: 27.0.12
+      targetRevision: 28.3.16
       helm:
         valueFiles:
           - $values/cluster/redis/values.yaml

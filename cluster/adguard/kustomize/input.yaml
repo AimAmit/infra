@@ -11,7 +11,7 @@ metadata:
     helm.sh/chart: adguardhome-0.1.12
     app.kubernetes.io/name: adguardhome
     app.kubernetes.io/instance: adguardhome
-    app.kubernetes.io/version: "v0.107.64"
+    app.kubernetes.io/version: "v1.0.0"
     app.kubernetes.io/managed-by: Helm
 spec:
   accessModes:
@@ -30,7 +30,7 @@ metadata:
     helm.sh/chart: adguardhome-0.1.12
     app.kubernetes.io/name: adguardhome
     app.kubernetes.io/instance: adguardhome
-    app.kubernetes.io/version: "v0.107.64"
+    app.kubernetes.io/version: "v1.0.0"
     app.kubernetes.io/managed-by: Helm
 spec:
   type: ClusterIP
@@ -72,7 +72,7 @@ metadata:
     helm.sh/chart: adguardhome-0.1.12
     app.kubernetes.io/name: adguardhome
     app.kubernetes.io/instance: adguardhome
-    app.kubernetes.io/version: "v0.107.64"
+    app.kubernetes.io/version: "v1.0.0"
     app.kubernetes.io/managed-by: Helm
 spec:
   strategy:
@@ -88,13 +88,13 @@ spec:
         helm.sh/chart: adguardhome-0.1.12
         app.kubernetes.io/name: adguardhome
         app.kubernetes.io/instance: adguardhome
-        app.kubernetes.io/version: "v0.107.64"
+        app.kubernetes.io/version: "v1.0.0"
         app.kubernetes.io/managed-by: Helm
     spec:
       serviceAccountName: default
       containers:
         - name: adguardhome
-          image: "adguard/adguardhome:v0.107.64"
+          image: "adguard/adguardhome:v1.0.0"
           imagePullPolicy: IfNotPresent
           ports:
             - containerPort: 3000
@@ -154,7 +154,7 @@ metadata:
     helm.sh/chart: adguardhome-0.1.12
     app.kubernetes.io/name: adguardhome
     app.kubernetes.io/instance: adguardhome
-    app.kubernetes.io/version: "v0.107.64"
+    app.kubernetes.io/version: "v1.0.0"
     app.kubernetes.io/managed-by: Helm
   annotations:
     cert-manager.io/cluster-issuer: letsencrypt-issuer

@@ -90,7 +90,7 @@ spec:
         # .stignore on the rw share, so the Mac never sees a .git directory and
         # Obsidian never fights it.
         - name: git-history
-          image: alpine/git:2.45.2
+          image: alpine/git:2.54.1
           securityContext:
             allowPrivilegeEscalation: false
             readOnlyRootFilesystem: true
