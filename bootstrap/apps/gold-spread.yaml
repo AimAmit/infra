@@ -1,0 +1,20 @@
+apiVersion: argoproj.io/v1alpha1
+kind: Application
+metadata:
+  name: gold-spread
+  namespace: argocd
+spec:
+  project: default
+  source:
+    repoURL: https://github.com/AimAmit/infra.git
+    targetRevision: HEAD
+    path: projects/gold-spread
+  destination:
+    server: https://kubernetes.default.svc
+    namespace: mfn-allocation
+  syncPolicy:
+    automated:
+      prune: true
+      selfHeal: true
+    syncOptions:
+      - ApplyOutOfSyncOnly=true
