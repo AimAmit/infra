@@ -55,7 +55,8 @@ spec:
   loadBalancerClass: tailscale
   allocateLoadBalancerNodePorts: false
   ports:
-  - port: 80
+  - name: http
+    port: 80
     targetPort: 8000
   selector:
     app: grafana-mcp
