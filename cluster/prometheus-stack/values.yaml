@@ -14,15 +14,22 @@ grafana:
     size: 1Gi
   defaultDashboardsEnabled: false
   sidecar:
+    # These sidecars share the pod network and have no external health probes.
     dashboards:
       searchNamespace: prometheus-stack
       resource: configmap
+      env:
+        HEALTH_HOST: "127.0.0.1"
+        HEALTH_PORT: "8084"
       folderAnnotation: grafana_folder
       provider:
         foldersFromFilesStructure: true
     datasources:
       searchNamespace: prometheus-stack
       resource: configmap
+      env:
+        HEALTH_HOST: "127.0.0.1"
+        HEALTH_PORT: "8082"
   grafana.ini:
     server:
       root_url: https://grafana.0xamit.com
