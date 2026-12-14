@@ -7,8 +7,7 @@ metadata:
     app: browserless
   annotations:
     # Publish to the tailnet (operator) as MagicDNS name "browserless".
-    # Tailnet-only, never public. NOTE: browserless has no TOKEN set, so any
-    # device on your tailnet can drive it — fine for a private tailnet.
+    # Browserless has no TOKEN. Restrict tailnet callers with Tailscale grants.
     tailscale.com/expose: "true"
     tailscale.com/hostname: "browserless"
 spec:

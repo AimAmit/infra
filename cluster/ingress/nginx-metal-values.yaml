@@ -5,11 +5,12 @@
 #
 
 controller:
-  allowSnippetAnnotations: true
+  allowSnippetAnnotations: false
   hostNetwork: true
   metrics:
     enabled: true
     service:
+      type: ClusterIP
       annotations:
         prometheus.io/scrape: "true"
         prometheus.io/port: "10254"

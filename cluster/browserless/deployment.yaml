@@ -15,9 +15,14 @@ spec:
       labels:
         app: browserless
     spec:
+      automountServiceAccountToken: false
       containers:
         - name: browserless
-          image: ghcr.io/browserless/chromium:latest
+          image: ghcr.io/browserless/chromium@sha256:a3540acc0e67d5908e9d27fee3dbbcd8472215a72e90ba9e260dfb1762853550
+          readinessProbe:
+            tcpSocket:
+              port: 3000
+            periodSeconds: 5
           ports:
             - containerPort: 3000
           env:

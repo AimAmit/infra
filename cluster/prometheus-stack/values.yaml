@@ -2,6 +2,9 @@ alertmanager:
   enabled: false
 
 grafana:
+  rbac:
+    namespaced: true
+    useExistingRole: grafana-provisioning
   persistence:
     enabled: true
     type: pvc
@@ -12,9 +15,14 @@ grafana:
   defaultDashboardsEnabled: false
   sidecar:
     dashboards:
+      searchNamespace: prometheus-stack
+      resource: configmap
       folderAnnotation: grafana_folder
       provider:
         foldersFromFilesStructure: true
+    datasources:
+      searchNamespace: prometheus-stack
+      resource: configmap
   grafana.ini:
     server:
       root_url: https://grafana.0xamit.com
@@ -40,6 +48,18 @@ grafana:
       - secretName: 0xamit-com-tls
         hosts:
           - grafana.0xamit.com
+
+# The chart's default role also grants access to Secrets.
+extraManifests:
+  - apiVersion: rbac.authorization.k8s.io/v1
+    kind: Role
+    metadata:
+      name: grafana-provisioning
+      namespace: prometheus-stack
+    rules:
+      - apiGroups: [""]
+        resources: ["configmaps"]
+        verbs: ["get", "list", "watch"]
 
 prometheus:
   prometheusSpec:
